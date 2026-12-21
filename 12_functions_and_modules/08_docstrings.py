@@ -3,19 +3,20 @@ def sum(a, b):
     c = a + b  
     return c
 
-print(sum.__doc__)
+#print(sum.__doc__)
 
 def add(c, d):
     """
     Returns the sum of two numbers.
 
     Parameters:
-    a (int): The first number.
-    b (int): The second number.
+    c (int): The first number.
+    d (int): The second number.
 
     Returns:
     int: The sum of the two numbers.
     """
     return c + d
 
-print(add.__doc__)
+#print(add.__doc__)
+help(add)
